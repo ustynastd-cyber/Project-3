@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Оплата — Fashion Store</title>
+</head>
+<body>
+<header>
+    <div class="logo">Fashion Store</div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="index.html#products">Каталог</a>
+        <a href="checkout.html">Оформлення</a>
+        <a href="analytics.html">Аналітика</a>
+        <a id="adminNavLink" href="admin.html" style="display:none">Адмін</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="actions">
+        <button id="loginBtn" onclick="location.href='login.html'">Увійти</button>
+        <button class="black" onclick="location.href='cart.html'">Кошик <span id="cartCount">0</span></button>
+    </div>
+</header>
+<main class="page-content page-center">
+    <section class="payment-card">
+        <h1 id="paymentTitle">Оплата</h1>
+        <p id="paymentText">Підготуйтеся підтвердити платіж.</p>
+        <div class="payment-summary">
+            <p><strong>Провайдер: </strong><span id="paymentProvider"></span></p>
+            <p><strong>Сума: </strong><span id="paymentAmount"></span></p>
+            <p><strong>Номер замовлення: </strong><span id="paymentOrderId"></span></p>
+        </div>
+        <button id="confirmPaymentBtn" class="black">Підтвердити оплату</button>
+    </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Увійти — Fashion Store</title>
+</head>
+<body>
+<header>
+    <div class="logo">Fashion Store</div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="index.html#products">Каталог</a>
+        <a href="checkout.html">Оформлення</a>
+        <a href="analytics.html">Аналітика</a>
+        <a id="adminNavLink" href="admin.html" style="display:none">Адмін</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="actions">
+        <button id="loginBtn" onclick="location.href='login.html'">Увійти</button>
+        <button class="black" onclick="location.href='cart.html'">Кошик <span id="cartCount">0</span></button>
+    </div>
+</header>
+<main class="page-content page-center">
+    <section class="checkout-form">
+        <h1>Вхід до Fashion Store</h1>
+        <p>Введіть своє ім'я, щоб продовжити покупки.</p>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="userName">Ім'я</label>
+                <input type="text" id="userName" name="userName" placeholder="Ваше ім'я" required>
+            </div>
+            <button type="submit" class="black">Увійти</button>
+        </form>
+    </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

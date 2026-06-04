@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Аналітика — Fashion Store</title>
+</head>
+<body>
+<header>
+    <div class="logo">Fashion Store</div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="index.html#products">Каталог</a>
+        <a href="checkout.html">Оформлення</a>
+        <a href="analytics.html">Аналітика</a>
+        <a id="adminNavLink" href="admin.html" style="display:none">Адмін</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="actions">
+        <button id="loginBtn" onclick="location.href='login.html'">Увійти</button>
+        <button class="black" onclick="location.href='cart.html'">Кошик <span id="cartCount">0</span></button>
+    </div>
+</header>
+<main class="page-content">
+    <section class="page-intro">
+        <div class="analytics-header-row">
+            <div>
+                <h1>Аналітика покупок</h1>
+                <p>Перегляньте статистику замовлень, дохід та популярні платіжні методи.</p>
+            </div>
+            <button id="refreshAnalyticsBtn" class="black">Оновити</button>
+        </div>
+    </section>
+
+    <section class="analytics-page">
+        <div class="analytics-summary" id="analyticsSummary"></div>
+        <div class="analytics-chart-card">
+            <h2>Платіжні провайдери</h2>
+            <div id="providerChart" class="provider-chart"></div>
+        </div>
+        <div class="recent-orders-card">
+            <h2>Останні замовлення</h2>
+            <div id="recentOrders"></div>
+        </div>
+    </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/analytics.js"></script>
+</body>
+</html>

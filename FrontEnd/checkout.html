@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Оформлення замовлення — Fashion Store</title>
+</head>
+<body>
+<header>
+    <div class="logo">Fashion Store</div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="index.html#products">Каталог</a>
+        <a href="checkout.html">Оформлення</a>
+        <a href="analytics.html">Аналітика</a>
+        <a id="adminNavLink" href="admin.html" style="display:none">Адмін</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="actions">
+        <button id="loginBtn" onclick="location.href='login.html'">Увійти</button>
+        <button class="black" onclick="location.href='cart.html'">Кошик <span id="cartCount">0</span></button>
+    </div>
+</header>
+<main class="page-content">
+    <section class="page-intro">
+        <h1>Оформлення замовлення</h1>
+        <p>Заповніть дані та оберіть спосіб оплати. Після цього ви перейдете до імітації оплати через LiqPay, WayForPay або Fondy.</p>
+    </section>
+
+    <section class="checkout-page">
+        <form id="checkoutForm" class="checkout-form">
+            <div class="form-group">
+                <label for="customerName">Ім'я та прізвище</label>
+                <input type="text" id="customerName" name="customerName" placeholder="Ваше ім'я" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" placeholder="0991234567" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Адреса доставки</label>
+                <textarea id="address" name="address" placeholder="Ваша адреса" rows="3" required></textarea>
+            </div>
+
+            <fieldset class="form-group">
+                <legend>Оберіть тип оплати</legend>
+                <label><input type="radio" name="paymentMethod" value="card" checked> Карта</label>
+                <label><input type="radio" name="paymentMethod" value="cash"> Готівка при отриманні</label>
+            </fieldset>
+            <fieldset class="form-group" id="providerSelection">
+                <legend>Оберіть платіжного провайдера</legend>
+                <label><input type="radio" name="provider" value="LiqPay" checked> LiqPay</label>
+                <label><input type="radio" name="provider" value="WayForPay"> WayForPay</label>
+                <label><input type="radio" name="provider" value="Fondy"> Fondy</label>
+            </fieldset>
+            <button type="submit" class="black">Перейти до оплати</button>
+        </form>
+
+        <aside class="checkout-summary">
+            <h2>Підсумок замовлення</h2>
+            <div id="summaryItems"></div>
+            <p class="summary-line">Сума: <strong id="checkoutTotal">0 грн</strong></p>
+        </aside>
+    </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Кошик — Fashion Store</title>
+</head>
+<body>
+<header>
+    <div class="logo">Fashion Store</div>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="index.html#products">Каталог</a>
+        <a href="checkout.html">Оформлення</a>
+        <a href="analytics.html">Аналітика</a>
+        <a id="adminNavLink" href="admin.html" style="display:none">Адмін</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="actions">
+        <button id="loginBtn" onclick="location.href='login.html'">Увійти</button>
+        <button class="black" onclick="location.href='cart.html'">Кошик <span id="cartCount">0</span></button>
+    </div>
+</header>
+<main class="page-content">
+    <section class="page-intro">
+        <h1>Ваш кошик</h1>
+        <p>Тут зберігаються обрані товари. Ви можете змінити кількість, видалити позицію або перейти до оформлення.</p>
+    </section>
+
+    <section class="cart-page">
+        <div id="cartItems" class="cart-items"></div>
+        <aside class="cart-summary">
+            <h2>Сума замовлення</h2>
+            <p class="summary-line">Разом: <strong id="cartTotal">0 грн</strong></p>
+            <button id="checkoutBtn" class="black">Оформити замовлення</button>
+        </aside>
+    </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
